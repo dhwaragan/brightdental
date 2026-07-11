@@ -1,0 +1,24 @@
+[build]
+  functions = "netlify/functions"
+  publish = "dist"
+  command = "npm run build"
+
+[[redirects]]
+  from = "/api/admin/appointments/*"
+  to = "/.netlify/functions/admin-update-appointment"
+  status = 200
+
+[[redirects]]
+  from = "/api/admin/appointments"
+  to = "/.netlify/functions/admin-appointments"
+  status = 200
+
+[[redirects]]
+  from = "/api/appointments"
+  to = "/.netlify/functions/create-appointment"
+  status = 200
+
+[[redirects]]
+  from = "/api/health"
+  to = "/.netlify/functions/health"
+  status = 200

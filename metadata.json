@@ -1,0 +1,8 @@
+{
+  "name": "Bright Dental Clinic",
+  "description": "A premium dental clinic landing page with modern design, showcasing services, testimonials, and booking CTAs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
